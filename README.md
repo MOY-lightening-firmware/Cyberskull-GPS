@@ -34,11 +34,6 @@ No WiFi and no internet needed.
 
 Attach the cap with the power off, and fit the LoRa antenna before powering on.
 
-## Installation
-
-1. Install [Arduino IDE](https://www.arduino.cc/en/software) and the M5Stack board package.
-2. Install the libraries **M5Cardputer** (with its dependencies) and **TinyGPSPlus**.
-3. Open `CyberSkull_v9.ino`, select the **M5Cardputer** board and upload.
 
 If no port appears, switch the device off, hold **G0** and plug in USB.
 
