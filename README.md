@@ -4,6 +4,7 @@
 
 <img width="200" height="128" alt="cardputer 1" src="https://github.com/user-attachments/assets/27fc361e-60c5-4d57-9ce5-9698928bdd39" />
 
+<img width="400" height="254" alt="cardputer 2" src="https://github.com/user-attachments/assets/352e1f55-b4c9-4734-8f22-48842d73740a" />
 
 
 *by MOY*
@@ -88,3 +89,7 @@ The on-device editor opens `.txt`, `.csv` and `.gpx` files up to 8 KB.
 ## 🇹🇷 Kısaca
 
 M5Stack Cardputer ADV için GPS ve saat odaklı, 0 ve 1'lerden oluşan hareketli 3D kuru kafalı bir firmware. Konum işaretleyebilir, rotanı haritada görebilir, pusulayla işaretli noktaya dönebilir ve gittiğin yerleri SD karta kaydedebilirsin.
+
+Credits
+
+Created by MOY, with code written with the help of Claude (Anthropic).
