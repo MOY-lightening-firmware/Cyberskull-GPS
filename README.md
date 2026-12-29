@@ -94,4 +94,3 @@ Credits
 
 Created by MOY, with code written with the help of Claude (Anthropic).
 
-Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>
