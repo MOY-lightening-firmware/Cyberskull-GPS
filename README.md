@@ -93,3 +93,5 @@ M5Stack Cardputer ADV için GPS ve saat odaklı, 0 ve 1'lerden oluşan hareketli
 Credits
 
 Created by MOY, with code written with the help of Claude (Anthropic).
+
+Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>
